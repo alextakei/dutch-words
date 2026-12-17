@@ -1,0 +1,1000 @@
+aanbod|offer|Dat is een goed aanbod.
+aangeboden|offered|Ik kreeg een baan aangeboden.
+aangenomen|accepted|De wet is aangenomen.
+aangezien|since, as|Aangezien het regent, blijf ik.
+aanleiding|reason, cause|Wat was de aanleiding?
+aanpak|approach|Een nieuwe aanpak.
+aanval|attack|De beste verdediging is de aanval.
+aanvallen|to attack|De vijand gaat aanvallen.
+aanwezigheid|presence|Bedankt voor uw aanwezigheid.
+aardig|nice, kind|Ze is erg aardig.
+absoluut|absolutely|Absoluut niet!
+achtergrond|background|Op de achtergrond speelt muziek.
+acties|deals, actions|Er zijn leuke acties.
+actieve|active|Een actieve club.
+adres|address|Wat is je adres?
+advies|advice|Bedankt voor het advies.
+advocaat|lawyer|Ik heb een advocaat nodig.
+afbeelding|image|Bekijk de afbeelding.
+afbeeldingen|images|Klik op de afbeeldingen.
+afdeling|department|Op welke afdeling werk je?
+afgesloten|closed off|De weg is afgesloten.
+afhankelijk|dependent|Het is afhankelijk van het weer.
+afkomstig|coming from|Waar ben je afkomstig van?
+aflevering|episode|Ik zag de laatste aflevering.
+Afrikaanse|African|Ik luister naar Afrikaanse muziek.
+afscheid|farewell|We nemen afscheid.
+afspraak|appointment|Ik heb een afspraak bij de dokter.
+agenda|diary, agenda|Ik kijk even in mijn agenda.
+agent|officer, agent|Vraag het de agent.
+agenten|police officers|Twee agenten kwamen langs.
+akkoord|agreed, deal|Akkoord!
+aldus|thus, said|Dat is goed, aldus de minister.
+algemene|general|Ik heb een algemene vraag.
+allebei|both|We houden allebei van kaas.
+allen|all|Dank u allen!
+allerlei|all sorts of|Ik heb allerlei vragen.
+alsjeblieft|please|Een koffie, alsjeblieft.
+alweer|again (already)|Is het alweer vrijdag?
+angst|fear|Ze heeft angst voor spinnen.
+Antwerpen|Antwerp|Antwerpen ligt in België.
+antwoorden|answers|Ik weet de antwoorden.
+appartement|apartment|We huren een appartement.
+arm|poor, arm|Hij is arm.
+arme|poor|De arme hond!
+armen|arms, poor|Ze sloeg haar armen om me heen.
+artikelen|articles|Ik lees veel artikelen.
+arts|doctor|Ik moet naar de arts.
+as|ash, axis|Er ligt as in de haard.
+Australië|Australia|Mijn zus woont in Australië.
+auteur|author|Wie is de auteur?
+auto's|cars|Er staan veel auto's op straat.
+avonds|in the evening|'s Avonds kijk ik tv.
+Azië|Asia|We reizen door Azië.
+baas|boss|Mijn baas is aardig.
+bad|bath|Ik neem een bad.
+bal|ball|Gooi de bal!
+bedacht|thought up|Wie heeft dit bedacht?
+bedoel|mean|Wat bedoel je?
+bedoeld|meant|Zo was het niet bedoeld.
+bedoeling|intention|Dat was niet de bedoeling.
+been|leg, bone|Ik heb pijn aan mijn been.
+begraven|buried|Hij wordt morgen begraven.
+begrepen|understood|Heb je het begrepen?
+begrijp|understand|Ik begrijp het niet.
+begrip|understanding|Bedankt voor je begrip.
+behandeld|treated|Hij wordt goed behandeld.
+behandeling|treatment|De behandeling helpt.
+behoefte|need|Ik heb behoefte aan rust.
+behoorlijk|quite, decent|Het is behoorlijk koud.
+behouden|to preserve|We willen dit behouden.
+behulp|help (with)|Met behulp van een vriend.
+beiden|both|We zijn beiden moe.
+bekeken|viewed|Ik heb de film bekeken.
+bekijken|to view|Mag ik het huis bekijken?
+bel|call, bell|Bel me morgen.
+belachelijk|ridiculous|Dat is belachelijk!
+beleid|policy|Dat is ons beleid.
+Belgische|Belgian|Belgische chocolade is lekker.
+beneden|downstairs|Ik ben beneden.
+benen|legs|Mijn benen zijn moe.
+benieuwd|curious|Ik ben benieuwd!
+bepaald|determined|Dat is nog niet bepaald.
+bepalen|to determine|Jij mag het bepalen.
+beperkt|limited|De tijd is beperkt.
+bereid|willing|Ben je bereid te helpen?
+bereikt|reached|We hebben het doel bereikt.
+berg|mountain|We klimmen de berg op.
+bergen|mountains|We gaan naar de bergen.
+berichten|messages|Ik heb veel berichten.
+Berlijn|Berlin|We gaan naar Berlijn.
+beroep|profession|Wat is je beroep?
+beschermd|protected|Deze vogel is beschermd.
+bescherming|protection|Bescherming tegen de zon.
+beschouwd|regarded|Hij wordt beschouwd als een held.
+beschreven|described|Zoals hierboven beschreven.
+beslissing|decision|Dat is een moeilijke beslissing.
+besloot|decided|Ze besloot te blijven.
+besloten|decided|We hebben besloten te verhuizen.
+besluit|decision|Het besluit is genomen.
+bespreken|to discuss|We moeten iets bespreken.
+bestaande|existing|We houden de bestaande regels.
+bestellen|to order|Wil je iets bestellen?
+bestuur|board|Het bestuur vergadert vanavond.
+betaalt|pays|Wie betaalt de rekening?
+betekenen|to mean|Wat kan dat betekenen?
+betekenis|meaning|Wat is de betekenis?
+betrekking|relation|Dit heeft betrekking op jou.
+beurt|turn|Wie is er aan de beurt?
+bevestigd|confirmed|Het is bevestigd.
+bevindt|is located|Het station bevindt zich hier.
+bewegen|to move|Ik moet meer bewegen.
+beweging|movement|Ik heb meer beweging nodig.
+bewijs|proof, evidence|Er is geen bewijs.
+bewijzen|to prove|Kun je het bewijzen?
+bewoners|residents|De bewoners zijn boos.
+bewust|aware|Ben je je daarvan bewust?
+bezit|possession|Dat is mijn bezit.
+bezocht|visited|We hebben Rome bezocht.
+bezoeken|to visit|We gaan oma bezoeken.
+bezoekers|visitors|Het museum trekt veel bezoekers.
+bezorgd|worried|Ik ben bezorgd.
+bibliotheek|library|Ik ga naar de bibliotheek.
+bier|beer|Wil je een bier?
+bijdrage|contribution|Bedankt voor je bijdrage.
+bijeenkomst|meeting|De bijeenkomst begint om acht uur.
+bijzondere|special|Een bijzondere dag.
+binnenkort|soon|Binnenkort ga ik verhuizen.
+blauw|blue|Mijn fiets is blauw.
+blauwe|blue|Ik draag een blauwe broek.
+bleek|turned out|Het bleek een grap te zijn.
+bloed|blood|Ik geef bloed.
+bloemen|flowers|Ik koop bloemen voor mama.
+bomen|trees|In het park staan veel bomen.
+boodschap|message, errand|Wat is de boodschap?
+boom|tree|De boom is oud.
+boord|board|Welkom aan boord!
+boot|boat|We gaan met de boot.
+bos|forest, bunch|We wandelen in het bos.
+bouw|construction|Hij werkt in de bouw.
+Brazilië|Brazil|Ze komt uit Brazilië.
+breed|wide|De weg is breed.
+broek|trousers|Mijn broek is te kort.
+bronnen|sources|Welke bronnen gebruik je?
+brood|bread|Het brood is vers.
+brug|bridge|De brug is open.
+Brussel|Brussels|Brussel is de hoofdstad van België.
+buitenland|abroad|Ik werk in het buitenland.
+buitenlandse|foreign|Ik heb buitenlandse vrienden.
+bureau|desk, office|Het boek ligt op mijn bureau.
+buren|neighbours|De buren hebben een hond.
+burger|citizen|Elke burger mag stemmen.
+burgers|citizens|De burgers zijn boos.
+campagne|campaign|De campagne begint morgen.
+carrière|career|Ze maakt carrière.
+categorie|category|In welke categorie valt dit?
+cel|cell|De gevangene zit in de cel.
+centrale|central|Het centrale station is druk.
+cijfers|numbers, grades|Ik heb goede cijfers.
+collectie|collection|Hij heeft een grote collectie.
+collega|colleague|Mijn collega is ziek.
+collega's|colleagues|Mijn collega's zijn aardig.
+college|lecture|Ik heb om tien uur college.
+combinatie|combination|Een leuke combinatie.
+commissie|committee|De commissie vergadert.
+communicatie|communication|Goede communicatie is belangrijk.
+compleet|complete|Het is compleet.
+controleren|to check|Kun je dit controleren?
+creëren|to create|We creëren iets nieuws.
+culturele|cultural|Een culturele avond.
+daardoor|because of that|Daardoor kwam ik te laat.
+daarin|in that|Daarin heb je gelijk.
+daarop|on that|Daarop zei hij niets.
+dagelijkse|daily|Dat is mijn dagelijkse routine.
+dak|roof|De kat zit op het dak.
+dame|lady|Een oude dame zit op de bank.
+dans|dance|Mag ik deze dans?
+dansen|to dance|Zullen we dansen?
+datum|date|Wat is de datum vandaag?
+debat|debate|Het debat was fel.
+deden|did|Wat deden jullie gisteren?
+deelname|participation|Deelname is gratis.
+degene|the one|Hij is degene die het weet.
+democratie|democracy|Nederland is een democratie.
+dergelijke|such|Dergelijke dingen gebeuren.
+des|of the (old)|Des te beter!
+deuren|doors|De deuren gaan open.
+dichtbij|nearby|De winkel is dichtbij.
+dichter|poet, closer|Hij is een dichter.
+dienen|to serve|We dienen op tijd te komen.
+diensten|services|Wij bieden veel diensten.
+diep|deep|Het water is diep.
+dier|animal|Een hond is een trouw dier.
+digitale|digital|Een digitale camera.
+dik|thick, fat|Het boek is dik.
+dikke|thick, fat|Ik draag een dikke trui.
+ding|thing|Wat is dat ding?
+dinsdag|Tuesday|Dinsdag heb ik les.
+directe|direct|Een directe vlucht.
+directeur|director|De directeur is op vakantie.
+discussie|discussion|We hadden een lange discussie.
+dode|dead|Er ligt een dode vogel.
+dom|stupid|Dat was dom.
+donderdag|Thursday|Donderdag ben ik jarig.
+doorgaan|to continue|We moeten doorgaan.
+draagt|wears, carries|Ze draagt een rode jas.
+draaien|to turn|De aarde blijft draaien.
+draait|turns, runs|De machine draait.
+dromen|dreams|Ik heb rare dromen.
+droom|dream|Het was maar een droom.
+dubbele|double|Een dubbele espresso.
+Duits|German|Ik spreek geen Duits.
+duizend|thousand|Het kost duizend euro.
+duizenden|thousands|Er waren duizenden mensen.
+duren|to last|Hoe lang gaat het duren?
+duur|expensive|Dat is te duur.
+duurt|lasts, takes|Hoe lang duurt de film?
+duurzame|sustainable|Duurzame energie.
+economische|economic|Een economische crisis.
+editie|edition|De nieuwe editie is uit.
+eenheid|unity, unit|Eenheid is belangrijk.
+eenmaal|once|Eenmaal thuis ging ik slapen.
+eentje|one (single)|Mag ik er eentje?
+eenvoudig|simple|Het is heel eenvoudig.
+eer|honour|Het is me een eer.
+eet|eat|Wat eet je vanavond?
+eigenaar|owner|Wie is de eigenaar?
+eisen|demands|De eisen zijn hoog.
+elektrische|electric|Een elektrische fiets.
+Engeland|England|Hij woont in Engeland.
+Engelse|English|Ik lees een Engelse krant.
+enig|any, only|Heb je enig idee?
+enorme|enormous|Er staat een enorme boom.
+erger|worse|Het kan altijd erger.
+erin|in it|Stop het erin.
+ermee|with it|Wat doe je ermee?
+ernstig|serious|Is het ernstig?
+erover|about it|We praten erover.
+eruit|out of it|Haal het eruit.
+ervaren|experienced|Hij is een ervaren leraar.
+ervaringen|experiences|Ik heb goede ervaringen.
+Europees|European|Het Europees Parlement.
+evenals|as well as|Jan, evenals Piet, komt.
+eveneens|likewise|Hij was eveneens aanwezig.
+evenement|event|Het evenement is gratis.
+excuses|apologies|Mijn excuses!
+fantastisch|fantastic|Dat is fantastisch!
+fantastische|fantastic|Een fantastische avond!
+favoriete|favourite|Wat is je favoriete film?
+feestje|party|Kom je naar mijn feestje?
+feiten|facts|Dat zijn de feiten.
+fiets|bicycle|Ik ga op de fiets.
+fietsen|to cycle, bikes|We gaan fietsen.
+fijne|nice|Fijne feestdagen!
+finale|final|We staan in de finale!
+financiële|financial|Ze heeft financiële problemen.
+flink|a lot, sturdy|Het regent flink.
+fouten|mistakes|Ik maak veel fouten.
+gast|guest|Je bent onze gast.
+gasten|guests|De gasten komen om acht uur.
+gaten|holes|Mijn sokken hebben gaten.
+gaven|gave|Ze gaven ons een cadeau.
+gebeurde|happened|Het gebeurde gisteren.
+gebeurtenissen|events|Rare gebeurtenissen.
+gebieden|areas|In sommige gebieden regent het.
+gebleven|stayed|Ik ben thuis gebleven.
+gebouwd|built|Het huis is net gebouwd.
+gebouwen|buildings|De gebouwen zijn oud.
+gebrek|lack|Er is een gebrek aan tijd.
+gebruiker|user|Ben je een nieuwe gebruiker?
+gebruikers|users|De app heeft veel gebruikers.
+gebruikte|used|Ik koop een gebruikte auto.
+gedacht|thought|Dat had ik niet gedacht.
+gedachten|thoughts|Ik ben in gedachten.
+gedeelte|part|Het eerste gedeelte was saai.
+gedood|killed|Er is niemand gedood.
+gedrag|behaviour|Zijn gedrag is vreemd.
+gedragen|behaved, worn|Ze hebben zich goed gedragen.
+geel|yellow|De bloem is geel.
+geest|mind, spirit|Ze heeft een sterke geest.
+gefeliciteerd|congratulations|Gefeliciteerd!
+gegevens|data|Vul uw gegevens in.
+gehaald|passed, fetched|Ik heb mijn examen gehaald.
+geheim|secret|Het is een geheim.
+gehele|whole, entire|Het gehele land viert feest.
+geholpen|helped|Bedankt dat je me hebt geholpen.
+gekocht|bought|Ik heb een nieuwe jas gekocht.
+geldt|applies|Dat geldt voor iedereen.
+gele|yellow|Ik draag een gele jas.
+geleerd|learned|Ik heb veel geleerd.
+gelegenheid|occasion|Een speciale gelegenheid.
+geleid|led|Hij heeft het team geleid.
+geleverd|delivered|Het pakket is geleverd.
+gelezen|read|Heb je dat boek gelezen?
+gelooft|believes|Hij gelooft me niet.
+geluid|sound, noise|Wat is dat geluid?
+gelukt|succeeded|Het is gelukt!
+gemakkelijk|easy|Dat is niet gemakkelijk.
+gemeenschap|community|Een hechte gemeenschap.
+gemeenten|municipalities|Alle gemeenten doen mee.
+gemiddeld|on average|Gemiddeld slaap ik zeven uur.
+gemiddelde|average|Het gemiddelde is zeven.
+gemist|missed|Ik heb je gemist.
+genaamd|named|Een hond genaamd Max.
+generatie|generation|De jonge generatie.
+geniet|enjoy|Geniet ervan!
+Gent|Ghent|Gent is een mooie stad.
+geopend|opened|De winkel is net geopend.
+georganiseerd|organised|Wie heeft dit georganiseerd?
+geprobeerd|tried|Ik heb het geprobeerd.
+geraakt|hit, moved|Ik ben geraakt door zijn woorden.
+geregeld|arranged|Ik heb alles geregeld.
+gericht|aimed|Het boek is gericht op kinderen.
+geschikt|suitable|Is dit geschikt voor kinderen?
+gespeeld|played|We hebben buiten gespeeld.
+gesprekken|conversations|Ik voer veel gesprekken.
+gestart|started|We zijn gestart.
+gesteld|put, stated|Ik heb een vraag gesteld.
+gestolen|stolen|Mijn tas is gestolen.
+gestuurd|sent|Ik heb je een mail gestuurd.
+getrouwd|married|Ze zijn al tien jaar getrouwd.
+gevaar|danger|Er is geen gevaar.
+gevaarlijk|dangerous|Dat is gevaarlijk!
+gevangen|caught|De dief is gevangen.
+gevangenis|prison|Hij zit in de gevangenis.
+gevestigd|based|Het bedrijf is in Utrecht gevestigd.
+gevoelens|feelings|Ik heb gevoelens voor haar.
+gevolgd|followed|Ik heb een cursus gevolgd.
+gevolgen|consequences|Dat heeft grote gevolgen.
+geweld|violence|Geweld is nooit goed.
+gewerkt|worked|Ik heb hard gewerkt.
+gewond|injured|Niemand is gewond.
+gezellig|cosy, fun|Het was erg gezellig!
+gezocht|searched|Ik heb overal gezocht.
+gezond|healthy|Groente is gezond.
+gezondheid|health|Gezondheid is belangrijk.
+gisteravond|last night|Gisteravond was het feest.
+glas|glass|Een glas water, graag.
+goedemorgen|good morning|Goedemorgen, hoe gaat het?
+goeie|good (informal)|Goeie vraag!
+golf|wave, golf|Er komt een grote golf.
+gooien|to throw|Kun je de bal gooien?
+goud|gold|Ze won goud.
+gouden|golden|Ze draagt een gouden ring.
+graden|degrees|Het is twintig graden.
+grap|joke|Dat was maar een grap.
+grappig|funny|Dat is grappig!
+grens|border, limit|We rijden over de grens.
+grenzen|borders|De grenzen zijn open.
+Griekenland|Greece|We gaan naar Griekenland.
+groei|growth|De groei is snel.
+groeien|to grow|Planten groeien snel.
+groen|green|Het licht is groen.
+groene|green|Ik draag een groene trui.
+groepen|groups|De kinderen werken in groepen.
+groter|bigger|Ons nieuwe huis is groter.
+grotere|bigger|Ik wil een grotere kamer.
+haal|fetch, get|Ik haal koffie.
+haalt|fetches, gets|Hij haalt de kinderen op.
+hallo|hello|Hallo, hoe gaat het?
+halve|half|Een halve liter melk.
+handel|trade|Nederland leeft van de handel.
+handig|handy|Dat is handig.
+hangen|to hang|De foto's hangen aan de muur.
+hangt|hangs|De jas hangt aan de deur.
+harde|hard, loud|Ik hoorde een harde knal.
+haven|harbour, port|Rotterdam heeft een grote haven.
+heerlijke|delicious|Wat een heerlijke soep!
+heilige|holy, saint|Een heilige plek.
+held|hero|Je bent mijn held!
+heren|gentlemen|De heren spelen tennis.
+herinneren|to remember|Ik kan het me niet herinneren.
+herinneringen|memories|Mooie herinneringen.
+hierbij|herewith|Hierbij stuur ik de foto's.
+hierin|in this|Hierin staat alles.
+hierover|about this|Wat denk je hierover?
+hiervan|of this|Wat vind je hiervan?
+hiervoor|for this|Hiervoor heb ik geen tijd.
+historische|historic|Een historische stad.
+hoef|need (to)|Ik hoef niet te werken.
+hoek|corner|De bakker is om de hoek.
+hoeveelheid|amount|Een grote hoeveelheid water.
+hoeven|need (to)|Jullie hoeven niet te komen.
+hof|court|Het hof van de koning.
+hogere|higher|Ik betaal een hogere huur.
+honden|dogs|Honden moeten aan de lijn.
+honderd|hundred|Ik heb honderd euro.
+honderden|hundreds|Er waren honderden mensen.
+honger|hunger|Heb je honger?
+hoofdstad|capital city|Amsterdam is de hoofdstad.
+hoogste|highest|Dit is de hoogste toren.
+hoorde|heard|Ik hoorde een geluid.
+hopelijk|hopefully|Hopelijk komt hij.
+houten|wooden|Een houten tafel.
+huid|skin|Mijn huid is droog.
+huizen|houses|De huizen zijn duur.
+hè|isn't it?|Leuk, hè?
+hé|hey|Hé, hoe gaat het?
+ideeën|ideas|Heb je ideeën?
+inclusief|including|De prijs is inclusief ontbijt.
+indien|if|Indien nodig, bel mij.
+individuele|individual|Ik volg individuele lessen.
+Indonesië|Indonesia|Mijn opa komt uit Indonesië.
+indruk|impression|Hij maakt een goede indruk.
+industrie|industry|De industrie groeit.
+ineens|suddenly|Ineens was hij weg.
+ingezet|deployed|Er wordt extra politie ingezet.
+inhoud|content|Wat is de inhoud?
+initiatief|initiative|Dat is een goed initiatief.
+inspiratie|inspiration|Ik zoek inspiratie.
+instantie|authority, body|Welke instantie is dit?
+interessant|interesting|Wat interessant!
+interessante|interesting|Een interessante vraag.
+interesse|interest|Ik heb interesse in kunst.
+internationaal|international|Internationaal bekend.
+inzet|effort, stake|Bedankt voor je inzet.
+Italiaanse|Italian|Ik hou van Italiaanse pasta.
+Italië|Italy|We gaan naar Italië.
+jaarlijks|yearly|Het festival is jaarlijks.
+jaarlijkse|annual|Het jaarlijkse feest.
+jammer|a pity|Wat jammer!
+Japanse|Japanese|Ik hou van Japanse thee.
+justitie|justice|Het ministerie van Justitie.
+kaarten|cards, tickets|Heb je de kaarten?
+kabinet|cabinet|Het kabinet is gevallen.
+kader|frame, scope|Dat valt buiten het kader.
+kamp|camp|De kinderen gaan op kamp.
+kampioen|champion|Wie is de kampioen?
+kanaal|channel, canal|Op welk kanaal is het?
+kandidaat|candidate|Wie is de beste kandidaat?
+kansen|chances|Grijp je kansen.
+kantoor|office|Ik werk op kantoor.
+kapot|broken|Mijn telefoon is kapot.
+karakter|character|Ze heeft een sterk karakter.
+kat|cat|De kat slaapt.
+keek|looked|Ze keek naar buiten.
+kende|knew|Ik kende hem goed.
+keren|to turn, times|We moeten hier keren.
+keuken|kitchen|Mama staat in de keuken.
+kies|choose|Kies een kleur.
+klant|customer|De klant is koning.
+klanten|customers|We hebben veel klanten.
+klas|class|We zitten in dezelfde klas.
+klasse|class|Dat is klasse!
+klassieke|classical|Ik hou van klassieke muziek.
+kleding|clothing|Ik koop nieuwe kleding.
+kleren|clothes|Trek droge kleren aan.
+kleuren|colours|Ik hou van felle kleuren.
+klik|click|Klik hier.
+klinkt|sounds|Dat klinkt goed!
+koken|to cook|Ik kan goed koken.
+koningin|queen|De koningin zwaait.
+koninkrijk|kingdom|Het Koninkrijk der Nederlanden.
+koop|buy|Ik koop brood.
+korting|discount|Krijg ik korting?
+koud|cold|Mijn handen zijn koud.
+krant|newspaper|Ik lees de krant.
+kritiek|criticism|Hij kreeg veel kritiek.
+kust|coast, kisses|We wonen aan de kust.
+kwaad|angry, evil|Ben je kwaad op me?
+kwaliteit|quality|De kwaliteit is goed.
+kwestie|matter, issue|Het is een kwestie van tijd.
+laag|low, layer|Het water staat laag.
+laatst|recently|Laatst zag ik hem nog.
+lachen|to laugh|We moesten erg lachen.
+lag|lay|Het boek lag op tafel.
+lage|low|Ik zoek een lage tafel.
+lagen|layers|De taart heeft drie lagen.
+lager|lower|De prijs is lager.
+landelijke|national|Een landelijke staking.
+landschap|landscape|Wat een mooi landschap!
+langzaam|slowly|Rij langzaam!
+las|read (past)|Ik las een boek.
+lastig|tricky|Dat is lastig.
+leeft|lives|Hij leeft nog.
+leeg|empty|De fles is leeg.
+leek|seemed|Het leek een goed idee.
+leer|learn, leather|Ik leer Nederlands.
+leerlingen|pupils|De leerlingen luisteren goed.
+leest|reads|Hij leest de krant.
+leg|lay, put|Leg het op tafel.
+legt|lays, puts|Hij legt het boek op tafel.
+leidde|led|De weg leidde naar zee.
+leider|leader|Hij is een goede leider.
+leiding|leadership|Wie heeft de leiding?
+leidt|leads|Deze weg leidt naar het dorp.
+lekkere|tasty|Wat een lekkere taart!
+lengte|length|Wat is de lengte?
+letterlijk|literally|Letterlijk iedereen was er.
+leveren|to deliver|Ze leveren morgen.
+levert|delivers|Hij levert de pakketjes.
+lief|sweet, dear|Wat lief van je!
+liefst|preferably|Het liefst blijf ik thuis.
+liep|walked|Ik liep naar huis.
+lieve|dear, sweet|Wat een lieve hond!
+locatie|location|Wat is de locatie?
+lossen|to solve|We lossen het samen op.
+lot|fate, ticket|Het lot beslist.
+luister|listen|Luister naar mij!
+lukt|works out|Het lukt niet.
+ma|mum|Ma, wat eten we?
+maakten|made|We maakten een plan.
+maat|size, mate|Welke maat heb je?
+maatregelen|measures|De regering neemt maatregelen.
+maatschappelijke|social|Maatschappelijke problemen.
+maatschappij|society|De maatschappij verandert.
+makkelijker|easier|Dat is makkelijker.
+mama|mum|Mama, ik heb honger!
+manieren|ways, manners|Hij heeft goede manieren.
+mannelijke|male|Een mannelijke verpleger.
+mate|extent|In grote mate klopt het.
+materiaal|material|Welk materiaal is dit?
+mede|partly, also|Het is mede jouw schuld.
+medewerker|employee|Hij is een nieuwe medewerker.
+medewerkers|employees|Het bedrijf heeft tien medewerkers.
+medische|medical|Ze heeft medische hulp nodig.
+meedoen|to join in|Mag ik meedoen?
+meerderheid|majority|De meerderheid is voor.
+meester|master, teacher|De meester is ziek.
+meid|girl|Wat een lieve meid!
+meiden|girls|De meiden gaan uit.
+melden|to report|Je moet je melden bij de balie.
+melding|report, alert|Ik maak een melding.
+meneer|sir, mister|Goedemorgen, meneer!
+menselijke|human|De menselijke natuur.
+merk|brand|Welk merk is dit?
+mevrouw|madam, Mrs|Goedemiddag, mevrouw!
+middelen|resources|We hebben weinig middelen.
+milieu|environment|Denk aan het milieu!
+miljard|billion|Het kost een miljard euro.
+miljoenen|millions|Miljoenen mensen kijken.
+min|minus|Het is min vijf buiten.
+ministerie|ministry|Hij werkt bij het ministerie.
+minstens|at least|Het duurt minstens een uur.
+minuut|minute|Wacht een minuut.
+missen|to miss|Ik ga je missen.
+missie|mission|De missie is geslaagd.
+mobiele|mobile|Een mobiele telefoon.
+mochten|were allowed|We mochten blijven.
+moderne|modern|We hebben een moderne keuken.
+moe|tired|Ben je moe?
+moeders|mothers|Alle moeders zijn welkom.
+mogelijke|possible|Is dat een mogelijke oplossing?
+mogelijkheden|possibilities|Er zijn veel mogelijkheden.
+mogelijkheid|possibility|Er is nog een mogelijkheid.
+momenteel|currently|Momenteel woon ik in Utrecht.
+momenten|moments|Mooie momenten.
+mond|mouth|Doe je mond open.
+mooiste|most beautiful|Dit is de mooiste dag.
+moslims|Muslims|Moslims vieren het suikerfeest.
+motor|engine|De motor start niet.
+muur|wall|Er hangt een foto aan de muur.
+namens|on behalf of|Namens het team, bedankt!
+nationaal|national|Het nationaal park is mooi.
+natuur|nature|Ik hou van de natuur.
+natuurlijke|natural|Een natuurlijke kleur.
+nauwelijks|hardly|Ik kan het nauwelijks geloven.
+neer|down|Zet het hier neer.
+negen|nine|Ik werk tot negen uur.
+netwerk|network|Het netwerk is traag.
+neus|nose|Mijn neus loopt.
+noem|name, call|Noem eens een voorbeeld.
+noemde|called, named|Hij noemde me een held.
+noemt|calls, names|Hij noemt mij altijd schat.
+nogal|rather|Het is nogal duur.
+nogmaals|once again|Nogmaals bedankt!
+noorden|north|Groningen ligt in het noorden.
+normale|normal|Dit is een normale prijs.
+nummers|songs, numbers|Ik luister naar nieuwe nummers.
+oceaan|ocean|De oceaan is diep.
+ochtend|morning|Ik loop elke ochtend hard.
+officieel|official|Het is nu officieel.
+olie|oil|Doe wat olie in de pan.
+olympische|Olympic|De Olympische Spelen.
+oma|grandma|Mijn oma is negentig.
+omhoog|up, upwards|Kijk omhoog!
+omstandigheden|circumstances|Goede omstandigheden.
+onafhankelijke|independent|Onafhankelijke pers.
+onderstaande|below|Lees de onderstaande tekst.
+ondertussen|meanwhile|Ondertussen kook ik.
+onderweg|on the way|Ik ben onderweg!
+onderwerp|subject, topic|Wat is het onderwerp?
+onderwerpen|topics|Welke onderwerpen bespreken we?
+onderzoeken|to investigate|We gaan het onderzoeken.
+ongeluk|accident|Er is een ongeluk gebeurd.
+onlangs|recently|Ik heb hem onlangs gezien.
+onmiddellijk|immediately|Kom onmiddellijk hier!
+onmogelijk|impossible|Dat is onmogelijk!
+ontbijt|breakfast|Het ontbijt is klaar.
+ontdekt|discovered|Ik heb iets nieuws ontdekt.
+ontmoet|met|Ik heb hem gisteren ontmoet.
+ontmoeten|to meet|Leuk je te ontmoeten!
+ontslag|resignation|Hij neemt ontslag.
+ontslagen|fired|Hij is ontslagen.
+ontwerp|design|Wat een mooi ontwerp!
+ontwikkeld|developed|Het land is goed ontwikkeld.
+ontwikkelen|to develop|We ontwikkelen een app.
+ontwikkelingen|developments|Er zijn nieuwe ontwikkelingen.
+ontworpen|designed|Wie heeft dit ontworpen?
+ontzettend|terribly|Het is ontzettend koud.
+onzin|nonsense|Dat is onzin!
+oog|eye|Ik heb iets in mijn oog.
+oorspronkelijk|originally|Oorspronkelijk wel.
+oorzaak|cause|Wat is de oorzaak?
+oost|east|Ik woon in Amsterdam Oost.
+openbaar|public|Openbaar vervoer is duur.
+openbare|public|Ik ga naar de openbare bibliotheek.
+openen|to open|Kun je het raam openen?
+operatie|operation|De operatie is gelukt.
+opgericht|founded|De club is in 1990 opgericht.
+opleiding|training|Ik volg een opleiding.
+oplossen|to solve|We moeten dit oplossen.
+opnemen|to pick up|Kun je de telefoon opnemen?
+oproep|call, appeal|Een oproep aan iedereen.
+optreden|performance|Het optreden was geweldig.
+opzichte|relative (to)|Ten opzichte van vorig jaar.
+oranje|orange|Alles is oranje op Koningsdag.
+organisaties|organisations|Veel organisaties helpen.
+organiseren|to organise|We organiseren een feest.
+originele|original|Is dit de originele versie?
+ouder|older, parent|Hij is ouder dan ik.
+oudere|older|Mijn oudere broer woont in Delft.
+overeenkomst|agreement|We hebben een overeenkomst.
+overige|remaining|De overige gasten komen later.
+overigens|by the way|Overigens, ik kom later.
+overwinning|victory|Een grote overwinning!
+paard|horse|Ik rijd op een paard.
+pad|path, toad|Volg het pad.
+pak|suit, pack|Hij draagt een pak.
+papa|dad|Papa is thuis.
+Parijs|Paris|We gaan naar Parijs.
+parlement|parliament|Het parlement stemt vandaag.
+passen|to fit, try on|Mag ik dit passen?
+past|fits|Deze jas past goed.
+patiënten|patients|De dokter ziet veel patiënten.
+paus|pope|De paus woont in Rome.
+perfecte|perfect|Het was de perfecte dag.
+pers|press|De pers is er ook.
+personeel|staff|Het personeel is vriendelijk.
+planten|plants|Ik heb veel planten.
+plekken|places|Er zijn veel mooie plekken.
+ploeg|team, plough|Onze ploeg heeft gewonnen.
+poging|attempt|Het was een goede poging.
+Polen|Poland|Ik kom uit Polen.
+politici|politicians|Politici praten veel.
+populair|popular|Dat liedje is populair.
+populaire|popular|Een populaire film.
+positief|positive|Blijf positief!
+positieve|positive|Dat is een positieve verandering.
+praktijk|practice|In de praktijk werkt het.
+premier|prime minister|De premier is ziek.
+presentatie|presentation|Ik geef morgen een presentatie.
+prijzen|prices, prizes|De prijzen stijgen.
+prins|prince|De prins trouwt.
+privé|private|Dat is privé.
+probeer|try|Probeer het nog eens.
+probeerde|tried|Ik probeerde te slapen.
+proces|process, trial|Het proces duurt lang.
+producten|products|Biologische producten zijn duur.
+productie|production|De productie stopt.
+profiel|profile|Bekijk mijn profiel.
+programma's|programmes|Ik kijk veel programma's.
+projecten|projects|We hebben veel projecten.
+publieke|public|De publieke omroep.
+raakt|hits, touches|Het raakt me diep.
+raakte|hit, touched|De bal raakte de paal.
+raar|strange, weird|Wat raar!
+raken|to hit, touch|Je mag het niet raken.
+rapport|report|Het rapport is klaar.
+reacties|reactions|Er kwamen veel reacties.
+reageren|to respond|Hoe moet ik reageren?
+rechtbank|court|De zaak komt voor de rechtbank.
+rechten|rights, law|Ik studeer rechten.
+rechts|right|Ga hier rechts.
+red|save, manage|Ik red het wel.
+redden|to save, cope|We redden het wel.
+redenen|reasons|Er zijn veel redenen.
+reed|rode, drove|Ik reed naar huis.
+reeds|already|Ik heb reeds betaald.
+reeks|series, row|Een reeks problemen.
+regel|rule, line|Dat is de regel.
+regelen|to arrange|Ik ga het regelen.
+regelmatig|regularly|Ik sport regelmatig.
+regen|rain|Er komt regen aan.
+regionale|regional|De regionale krant.
+reizen|to travel|Ik hou van reizen.
+rekening|bill, account|Mag ik de rekening?
+relatief|relatively|Het is relatief goedkoop.
+republiek|republic|Frankrijk is een republiek.
+resultaat|result|Het resultaat is goed.
+richt|aims, directs|Hij richt zich op werk.
+richten|to aim, focus|We richten ons op kwaliteit.
+rijdt|drives, rides|Hij rijdt een rode auto.
+rijk|rich|Hij is erg rijk.
+rijke|rich|Een rijke man.
+risico|risk|Dat is een groot risico.
+rivier|river|De rivier is breed.
+roepen|to call, shout|Ik hoor iemand roepen.
+roept|calls|Mama roept ons.
+rondom|around|Rondom het huis staan bomen.
+rood|red|Het licht staat op rood.
+rug|back|Ik slaap op mijn rug.
+ruzie|quarrel|Ze hebben ruzie.
+samenleving|society|De samenleving verandert snel.
+schat|treasure, dear|Dag schat!
+schatje|sweetie|Dag schatje!
+schiet|shoots|Hij schiet op het doel.
+schoenen|shoes|Ik koop nieuwe schoenen.
+scholen|schools|De scholen zijn dicht.
+schoon|clean|Het huis is schoon.
+schrijf|write|Ik schrijf je morgen.
+schrijft|writes|Ze schrijft een boek.
+schrijver|writer|Hij is een bekende schrijver.
+schuldig|guilty|Hij is schuldig.
+seconden|seconds|Wacht tien seconden.
+selectie|selection|Hij zit in de selectie.
+serieus|serious|Ben je serieus?
+sfeer|atmosphere|De sfeer is goed.
+simpel|simple|Het is heel simpel.
+sindsdien|since then|Sindsdien woon ik hier.
+sint|saint|Sint Nicolaas komt in december.
+slaan|to hit|Je mag niet slaan.
+slaap|sleep|Ik heb slaap nodig.
+slaat|hits|Hij slaat de bal.
+slachtoffer|victim|Hij is het slachtoffer.
+slachtoffers|victims|Er zijn geen slachtoffers.
+slim|smart|Ze is erg slim.
+slot|lock, castle|De deur zit op slot.
+sluit|close|Sluit de deur!
+snelheid|speed|De snelheid is hoog.
+snelle|fast|Een snelle auto.
+sneller|faster|Kan het sneller?
+sociaal|social|Hij is erg sociaal.
+soldaten|soldiers|De soldaten marcheren.
+sommigen|some (people)|Sommigen zijn het niet eens.
+Spaans|Spanish|Ik leer Spaans.
+Spaanse|Spanish|Ik eet graag Spaanse tapas.
+speel|play|Ik speel gitaar.
+speelde|played|Hij speelde piano.
+speler|player|Hij is een goede speler.
+spijt|regret|Het spijt me.
+spoor|track, trace|De trein vertrekt van spoor vijf.
+sporen|traces, tracks|Er zijn geen sporen.
+sprak|spoke|Ze sprak met de buren.
+sprake|question (of)|Er is geen sprake van!
+spreekt|speaks|Ze spreekt drie talen.
+spullen|stuff, things|Pak je spullen in.
+sta|stand|Ik sta op het perron.
+stadion|stadium|Het stadion is vol.
+standaard|standard|Dat is standaard.
+stappen|to step|We stappen in de trein.
+starten|to start|De auto wil niet starten.
+steen|stone|Een steen in de schoen.
+steken|to sting, stick|Een bij kan steken.
+stelde|asked, put|Ze stelde een vraag.
+stenen|stones|De muur is van stenen.
+ster|star|Ze is een ster.
+sterke|strong|Ik hou van sterke koffie.
+sterker|stronger|Samen staan we sterker.
+sterren|stars|Kijk naar de sterren.
+sterven|to die|Planten sterven zonder water.
+steun|support|Bedankt voor je steun.
+stichting|foundation|Ze werkt voor een stichting.
+stierf|died|Zijn hond stierf vorig jaar.
+stijl|style|Ik hou van haar stijl.
+stoel|chair|Pak een stoel.
+stof|dust, fabric|Er ligt stof op de kast.
+stonden|stood|We stonden in de regen.
+straf|punishment|Dat is een zware straf.
+strand|beach|We gaan naar het strand.
+stroom|power, current|De stroom is uitgevallen.
+studie|study, studies|Hoe gaat je studie?
+stukje|little piece|Wil je een stukje taart?
+stukken|pieces|Het glas viel in stukken.
+taak|task|Dat is jouw taak.
+tafel|table|Het eten staat op tafel.
+talen|languages|Hoeveel talen spreek je?
+tas|bag|Mijn tas is zwaar.
+techniek|technique|De techniek is lastig.
+technische|technical|Een technische fout.
+technologie|technology|Technologie verandert snel.
+tegelijkertijd|simultaneously|Ze praten tegelijkertijd.
+tegenover|opposite|Ik woon tegenover de school.
+teken|sign, draw|Dat is een goed teken.
+tekenen|to draw, sign|Ik kan goed tekenen.
+teksten|texts|Ik schrijf teksten.
+televisie|television|We kijken televisie.
+telt|counts|Elke stem telt.
+temperatuur|temperature|De temperatuur stijgt.
+tenminste|at least|Tenminste regent het niet.
+tenzij|unless|Ik kom, tenzij het regent.
+termijn|term, period|Op korte termijn lukt het niet.
+terrein|grounds|Het terrein is groot.
+testen|to test|We gaan het testen.
+teveel|too much|Ik heb teveel gegeten.
+tevreden|satisfied|Ik ben heel tevreden.
+thee|tea|Wil je thee?
+thema|theme|Wat is het thema?
+theorie|theory|In theorie klopt het.
+tijdelijk|temporary|Het is maar tijdelijk.
+tijden|times|Het waren zware tijden.
+tijdje|while|Ik ben een tijdje weg.
+tijdschrift|magazine|Ik lees een tijdschrift.
+toegevoegd|added|Ik heb suiker toegevoegd.
+toestemming|permission|Je hebt toestemming nodig.
+toevallig|by chance|Toevallig zag ik hem.
+ton|ton, barrel|Het weegt een ton.
+tonen|to show|Hij wil zijn werk tonen.
+toon|tone, show|Toon me je foto's.
+toont|shows|Hij toont zijn paspoort.
+totale|total|De totale prijs is twintig euro.
+totdat|until|Wacht totdat ik terug ben.
+traditionele|traditional|Een traditionele maaltijd.
+trainer|coach|De trainer is boos.
+trap|stairs|Ik loop de trap op.
+trein|train|Ik neem de trein naar Utrecht.
+trek|appetite, pull|Ik heb trek in pizza.
+trekt|pulls|Hij trekt aan het touw.
+troepen|troops|De troepen trekken terug.
+trok|pulled|Hij trok aan de deur.
+trouw|loyal|Hij is altijd trouw.
+trouwen|to marry|Ze gaan trouwen!
+trouwens|by the way|Trouwens, hoe gaat het?
+tuin|garden|We zitten in de tuin.
+Turkije|Turkey|We gaan naar Turkije.
+Turkse|Turkish|Ik eet graag Turkse pizza.
+twaalf|twelve|Het is twaalf uur.
+twijfel|doubt|Ik twijfel nog.
+twintig|twenty|Ik ben twintig jaar.
+uitdaging|challenge|Dat is een uitdaging.
+uiteraard|of course|Uiteraard help ik je.
+uitgebreid|extensive|Een uitgebreid ontbijt.
+uitgezonden|broadcast|De film wordt vanavond uitgezonden.
+uitslag|result|Wat is de uitslag?
+uitspraak|pronunciation|Mijn uitspraak is slecht.
+unie|union|De Unie telt veel landen.
+unieke|unique|Een unieke kans.
+uren|hours|Ik werk veel uren.
+vaker|more often|Kom vaker langs!
+vandaan|from (where)|Waar kom je vandaan?
+vaste|fixed, steady|Ik heb een vaste baan.
+vechten|to fight|Ze vechten om het speelgoed.
+veilige|safe|Een veilige plek.
+veld|field|De koeien staan in het veld.
+velen|many|Velen kwamen kijken.
+verandering|change|Tijd voor verandering!
+verandert|changes|Alles verandert.
+verantwoordelijk|responsible|Verantwoordelijk zijn is zwaar.
+verantwoordelijkheid|responsibility|Verantwoordelijkheid nemen.
+verband|connection|Er is geen verband.
+verbeteren|to improve|Ik wil mijn Nederlands verbeteren.
+verbinding|connection|Er is geen verbinding.
+verboden|forbidden|Roken is hier verboden.
+verbonden|connected|Alles is met elkaar verbonden.
+verdachte|suspect|De verdachte is opgepakt.
+verdeeld|divided|De groep is verdeeld.
+verdere|further|Voor verdere vragen, bel ons.
+verdienen|to earn|Ik wil meer verdienen.
+verdient|earns, deserves|Hij verdient veel geld.
+verdwenen|disappeared|Mijn fiets is verdwenen.
+verdwijnen|to disappear|Het probleem zal verdwijnen.
+verenigd|united|Het Verenigd Koninkrijk.
+vereniging|association|Hij is lid van een vereniging.
+vergadering|meeting|Ik heb een vergadering.
+vergelijking|comparison|Dat is geen eerlijke vergelijking.
+verjaardag|birthday|Gefeliciteerd met je verjaardag!
+verkeer|traffic|Er is veel verkeer.
+verkeerd|wrong|Dat is verkeerd.
+verkeerde|wrong|Ik nam de verkeerde trein.
+verklaring|statement|Hij legt een verklaring af.
+verkocht|sold|Het huis is verkocht.
+verkoop|sale|De verkoop begint morgen.
+verkopen|to sell|Ik wil mijn auto verkopen.
+verliefd|in love|Ik ben verliefd!
+verlies|loss|Het verlies doet pijn.
+verliezen|to lose|We mogen niet verliezen.
+vermeld|mentioned|Zoals vermeld in de mail.
+vermist|missing|Het meisje is vermist.
+veroorzaakt|caused|De storm heeft schade veroorzaakt.
+verplicht|mandatory|Het is verplicht.
+verscheen|appeared|Hij verscheen te laat.
+verschenen|appeared|Het boek is net verschenen.
+verschillen|differences|Er zijn grote verschillen.
+verslag|report|Schrijf een verslag.
+vertaling|translation|Is deze vertaling goed?
+vertel|tell|Vertel eens!
+verteld|told|Heb je het hem verteld?
+vertelde|told|Ze vertelde een grap.
+vertrek|departure|Het vertrek is om negen uur.
+vertrekken|to leave|We vertrekken om acht uur.
+vervangen|to replace|Ik moet de lamp vervangen.
+vervoer|transport|Openbaar vervoer is handig.
+verwachten|to expect|Wat kunnen we verwachten?
+verwijderd|removed|Het bericht is verwijderd.
+verwijderen|to remove|Kun je dit verwijderen?
+verzet|resistance|Het verzet in de oorlog.
+verzoek|request|Op verzoek van de klant.
+vierde|fourth|Ik woon op de vierde verdieping.
+vieren|to celebrate|We vieren zijn verjaardag.
+vis|fish|Ik eet graag vis.
+vissen|to fish, fish|We gaan vissen.
+Vlaamse|Flemish|Een Vlaamse schrijver.
+Vlaanderen|Flanders|Vlaanderen ligt in België.
+vlag|flag|De vlag hangt uit.
+vlees|meat|Ik eet geen vlees.
+vliegen|to fly|Vogels kunnen vliegen.
+vliegtuig|plane|Het vliegtuig landt zo.
+vlucht|flight|Mijn vlucht is vertraagd.
+vluchtelingen|refugees|Er komen veel vluchtelingen.
+vluchten|to flee|Ze moesten vluchten.
+voedsel|food|Er is genoeg voedsel.
+voelde|felt|Ik voelde me niet lekker.
+voeren|to feed|We voeren de eendjes.
+voet|foot|Ik ga te voet.
+voeten|feet|Mijn voeten doen pijn.
+voldoende|sufficient|Dat is voldoende.
+volg|follow|Volg mij!
+volgde|followed|Hij volgde mij.
+volle|full|De volle maan schijnt.
+volledige|complete|Lees de volledige tekst.
+volwassen|adult|Ze is al volwassen.
+vonden|found|We vonden het leuk.
+voorbeelden|examples|Geef me een paar voorbeelden.
+voordeel|advantage|Dat is een groot voordeel.
+voormalig|former|Hij is een voormalig minister.
+voornamelijk|mainly|We eten voornamelijk groente.
+voorstel|proposal|Ik heb een voorstel.
+voorstellen|to introduce|Mag ik me even voorstellen?
+voort|on, forth|Het werk gaat voort.
+vooruit|forward|Vooruit, we gaan!
+voorzien|provided|Daar is in voorzien.
+voorzitter|chairman|Hij is de voorzitter van de club.
+vormt|forms|Dit vormt een probleem.
+vrede|peace|We willen vrede.
+vreemd|strange|Dat is vreemd.
+vreemde|strange|Er stond een vreemde man.
+vreselijk|terrible|Wat vreselijk!
+vrijheid|freedom|Vrijheid is belangrijk.
+vrijwel|almost|Het is vrijwel klaar.
+vrijwilligers|volunteers|We zoeken vrijwilligers.
+vrouwelijke|female|Een vrouwelijke piloot.
+vuur|fire|Het vuur is warm.
+vóór|for, before|Ik ben vóór het plan.
+waarde|value|Wat is de waarde?
+waarden|values|Onze waarden zijn belangrijk.
+waarna|after which|We aten, waarna we gingen slapen.
+waarvoor|what for|Waarvoor is dit?
+wapen|weapon|Hij had een wapen.
+wapens|weapons|Wapens zijn verboden.
+war|confusion|Ik ben in de war.
+ware|true, real|Is dit ware liefde?
+wedstrijden|matches|Ik kijk alle wedstrijden.
+wegen|roads, to weigh|De wegen zijn glad.
+wellicht|perhaps|Wellicht kom ik later.
+wens|wish|Wat is je wens?
+wensen|wishes|Beste wensen voor het nieuwe jaar!
+wereldwijd|worldwide|Het is wereldwijd bekend.
+werkelijk|really|Werkelijk prachtig!
+werkelijkheid|reality|In werkelijkheid was het anders.
+werknemers|employees|De werknemers staken.
+werkte|worked|Ik werkte vroeger in een winkel.
+westen|west|De zon gaat onder in het westen.
+wetenschap|science|Ik hou van wetenschap.
+wijk|district|Ik woon in een rustige wijk.
+wijn|wine|Een glas rode wijn, graag.
+wijze|manner, wise|Op deze wijze lukt het.
+wijzen|to point|Je mag niet wijzen.
+wilden|wanted|We wilden naar huis.
+winkel|shop|De winkel is open.
+winkels|shops|De winkels zijn open op zondag.
+winnaar|winner|Wie is de winnaar?
+winst|profit|Het bedrijf maakt winst.
+wint|wins|Wie wint er?
+wisten|knew|We wisten het niet.
+woensdag|Wednesday|Woensdag heb ik vrij.
+won|won|Wie won de wedstrijd?
+woning|home|We zoeken een nieuwe woning.
+woon|live|Ik woon hier al lang.
+woont|lives|Waar woont hij?
+wou|wanted|Ik wou je bellen.
+zagen|saw|We zagen een hert.
+zak|bag, pocket|Mijn sleutels zitten in mijn zak.
+zaten|sat|We zaten in de tuin.
+zeiden|said|Ze zeiden niets.
+zette|put, set|Ze zette koffie.
+ziek|ill, sick|Ik ben ziek.
+ziekte|illness|Hij heeft een ernstige ziekte.
+zingen|to sing|Ze kan mooi zingen.
+zodra|as soon as|Bel me zodra je er bent.
+zogenaamde|so-called|Hij is een zogenaamde expert.
+zoiets|such a thing|Zoiets heb ik nog nooit gezien.
+zolang|as long as|Zolang het droog is, fiets ik.
+zorgt|takes care|Ze zorgt voor de kinderen.
+zover|so far|Is het al zover?
+zuiden|south|We gaan naar het zuiden.
+zulke|such|Zulke mensen zijn zeldzaam.
+zult|will|U zult het zien.
+zus|sister|Mijn zus woont in Gent.
+zwanger|pregnant|Ze is zwanger.
+Zweden|Sweden|We gaan naar Zweden.
+zwemmen|to swim|Kun je zwemmen?
